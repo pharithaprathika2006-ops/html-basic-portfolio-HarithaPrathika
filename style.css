@@ -1,0 +1,114 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:white;
+    text-align: center;
+    margin-top: 50px;
+
+}
+h1{
+    color: blue;
+    font-size: 40px;
+
+}
+.intro1{
+    font-size: 18px;
+    color: rgb(241, 20, 23);
+    max-width: 600px;
+    margin: auto;
+}
+.intro2{
+    font-size: 18px;
+    color: rgb(241, 20, 23);
+    max-width: 600px;
+    margin: auto;
+}
+h2{
+     color: blue;
+   
+
+}
+.aboutme{
+    font-size: 18px;
+    color: rgb(6, 6, 6);
+    max-width: 600px;
+    margin: auto;
+    
+    text-align: center;
+    text-align: justify;
+    line-height: 25px;
+    text-indent: 10px;
+}
+
+.skill{
+    text-align: center;
+    color: blue;
+
+}
+.skilllist{
+    font-size: 18px;
+    color: black;
+    text-align: left;
+    max-width: 300px;
+    margin: auto;
+}
+
+.lg{
+     text-align: center;
+    color: blue;
+}
+
+.goal{
+     font-size: 18px;
+    color: rgb(15, 15, 15);
+    text-align: left;
+    max-width: 300px;
+    margin: auto;
+    
+
+}
+.protitle{
+    text-align: center;
+    color: blue;
+
+}
+.table{
+     width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: 'Times New Roman', Times, serif;
+    color:#0c0c0c;
+    text-align: left;
+    max-width: 600px;
+}
+ .table,td,th{
+            border: 2px solid rgb(14, 14, 14);
+            border-collapse: collapse ;
+            text-align: center;
+        }
+.contact
+{
+    text-align: center;
+    color: blue;
+}
+.contactme{
+     text-align: center;
+    color: blue;
+
+}
+.btn1{
+    background-color: #e90a27;
+     color: #fff;
+    padding:  10px 20px;
+    border: none;
+    border-radius: 5px;
+     cursor: pointer;
+}
+
+.btn2{
+    background-color: #e90a27;
+     color: #fff; 
+     padding: 10px 20px;
+      border: none; 
+      border-radius: 5px;
+     cursor: pointer;
+}
